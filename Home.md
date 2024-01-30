@@ -1,3 +1,16 @@
+### `Installation`
+```bash
+git clone https://github.com/lxRbckl/Project-Acta-Mea.git
+
+cd Project-Acta-Mea
+
+echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
+```
+*`What the following does; this installation for developer mode`*
+
+---
+
 ### `Using Kubernetes`
 ```yaml
 apiVersion: v1
@@ -16,3 +29,7 @@ spec:
           value: ""
 ```
 *`What the following does`*
+
+---
+
+### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-acta-mea/general)
