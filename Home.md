@@ -28,7 +28,7 @@ spec:
         - name: tokenGitHub
           value: ""
 ```
-*`What the following does`*
+*`What the following does; add more variables to override Dockerfile defaults`*
 
 ---
 
