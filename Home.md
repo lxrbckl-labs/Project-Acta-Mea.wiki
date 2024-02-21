@@ -1,32 +1,13 @@
-### `Installation`
-```bash
-git clone https://github.com/lxRbckl/Project-Acta-Mea.git
-
-cd Project-Acta-Mea
-
-echo -e '#!/bin/bash\n\nnode ./hook/pre-commit.js' > .git/hooks/pre-commit
-chmod +x .git/hooks/pre-commit
-```
-*`What the following does; this installation for developer mode`*
-
----
-
-### `Using Kubernetes`
+### `Docker Compose`
 ```yaml
-apiVersion: v1
-kind: Pod
-metadata:
-  name: acta-mea
-spec:
-  restartPolicy: Always
-  containers:
-    - name: acta-mea
-      image: lxrbckl/project-acta-mea:latest
-      env:
-        - name: tokendiscord
-          value: ""
-        - name: tokenGitHub
-          value: ""
+version: '3.8'
+
+services:
+  acta-mea:
+    image: lxrbckl/project-acta-mea:latest
+    environment:
+      - tokenGitHub=
+      - tokenDiscord=
 ```
 *`What the following does; add more variables to override Dockerfile defaults`*
 
