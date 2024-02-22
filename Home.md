@@ -3,9 +3,15 @@
 version: '3.8'
 
 services:
-  acta-mea:
+  am:
     image: lxrbckl/project-acta-mea:latest
     environment:
+      - owner=
+      - filepath=
+      - branch=
+      - guildId=
+      - repository=
+      - applicationId=
       - tokenGitHub=
       - tokenDiscord=
 ```
