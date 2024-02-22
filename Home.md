@@ -7,13 +7,13 @@ services:
     image: lxrbckl/project-acta-mea:latest
     environment:
       - owner=
-      - filepath=
       - branch=
       - guildId=
+      - filepath=
       - repository=
-      - applicationId=
       - tokenGitHub=
       - tokenDiscord=
+      - applicationId=
 ```
 *`What the following does; add more variables to override Dockerfile defaults`*
 
