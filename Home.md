@@ -14,6 +14,9 @@ services:
       - branch=
       - repository=
 
+      - port=2375
+      - hostIP=
+
       - guildId=
       - channelId=
       - applicationId=
