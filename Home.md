@@ -30,7 +30,7 @@ x-global:
   "swarm" : {}
 }
 ```
-
+*` `*
 ---
 
 ### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-acta-mea/general)
