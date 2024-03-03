@@ -6,14 +6,20 @@ services:
   am:
     image: lxrbckl/project-acta-mea:latest
     environment:
-      - owner=
-      - branch=
-      - guildId=
-      - filepath=
-      - repository=
-      - tokenGitHub=
+      - tokenOctokit=
       - tokenDiscord=
+
+      - owner=
+      - filepath=data.json
+      - branch=
+      - repository=
+
+      - guildId=
+      - channelId=
       - applicationId=
+
+x-global:
+  pull: always
 ```
 *`What the following does; add more variables to override Dockerfile defaults`*
 
