@@ -23,6 +23,14 @@ x-global:
 ```
 *`What the following does; add more variables to override Dockerfile defaults`*
 
+### `Bootstrap Data`
+```json
+{
+  "host" : {},
+  "swarm" : {}
+}
+```
+
 ---
 
 ### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-acta-mea/general)
