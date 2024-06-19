@@ -1,5 +1,8 @@
-### `Docker Compose`
-```yaml
+## Docker Compose
+
+*`docker-compose.yml`*
+> `variable` **`required?`** `variable purpose`
+```yml
 version: '3.8'
 
 services:
@@ -24,16 +27,20 @@ services:
 x-global:
   pull: always
 ```
-*`What the following does; add more variables to override Dockerfile defaults`*
+
+---
 
 ### `Bootstrap Data`
+*`data.json`*
+> `variable` **`required?`** `variable purpose`
 ```json
 {
   "host" : {},
   "swarm" : {}
 }
 ```
-*` `*
+
 ---
 
-### [`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-acta-mea/general)
+## Resources
+[`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-acta-mea/general)
