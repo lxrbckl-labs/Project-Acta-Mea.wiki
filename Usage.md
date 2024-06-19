@@ -30,7 +30,7 @@ x-global:
 
 ---
 
-### `Bootstrap Data`
+## Bootstrap Data
 *`data.json`*
 > `variable` **`required?`** `variable purpose`
 ```json
