@@ -1,9 +1,8 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project Acta Mea
+> Administer servers and services via a Discord bot utilizing a remote data file.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
