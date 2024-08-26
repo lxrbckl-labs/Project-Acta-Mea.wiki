@@ -26,3 +26,8 @@ services:
       - repository=
       - file=
 ```
+
+---
+
+## Resources
+[`Docker Hub`](https://hub.docker.com/repository/docker/lxrbckl/project-acta-mea/general)
