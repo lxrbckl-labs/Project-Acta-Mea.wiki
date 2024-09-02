@@ -25,6 +25,7 @@ services:
       - host=
       - repository=
       - file=
+      - serviceAliasesURL=
 ```
 
 ---
